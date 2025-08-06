@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 20px;
+}
+
+.admin-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #002b5b;
+}
+
+form {
+    margin-bottom: 40px;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+textarea,
+select,
+input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #002b5b;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #001f3a;
+}
+
+.noticias-lista .noticia {
+    border-top: 1px solid #ccc;
+    padding: 15px 0;
+}
+
+.noticia img, .noticia video {
+    margin-top: 10px;
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+a {
+    text-decoration: none;
+    color: #002b5b;
+    font-weight: bold;
+}
+
+.btn-mensajes {
+    display: inline-block;
+    margin-bottom: 20px;
+    background-color: #00aaff;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.btn-mensajes:hover {
+    background-color: #008ecc;
+}

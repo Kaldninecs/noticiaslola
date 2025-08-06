@@ -1,0 +1,80 @@
+/* ======== Estilos globales ======== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fdfcea;
+  color: #002b5b;
+}
+
+/* ======== Header ======== */
+.header {
+  background-color: #002b5b;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* ======== Estilo cuerpo principal ======== */
+.main {
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.main h1 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #002b5b;
+}
+
+.main p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+span.categoria {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  background-color: #f4d35e;
+  color: #002b5b;
+  font-weight: bold;
+}
+
+/* Botón regresar */
+.btn-back {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 10px 20px;
+  background-color: #002b5b;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn-back:hover {
+  background-color: #004273;
+}

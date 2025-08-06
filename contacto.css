@@ -1,0 +1,73 @@
+.form-contacto {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.form-contacto label {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.form-contacto input,
+.form-contacto textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+.form-contacto button {
+  padding: 12px;
+  background-color: #002b5b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-contacto button:hover {
+  background-color: #004278;
+}
+
+.ok {
+  padding: 15px;
+  background: #daf5d4;
+  border: 1px solid #6ec56e;
+  border-radius: 8px;
+  text-align: center;
+  color: #155724;
+}
+
+/* ESTILO GENERAL (si quieres puedes moverlo a estilo_publico.css) */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdfcea;
+  margin: 0;
+  padding: 0;
+  color: #002b5b;
+}
+.header {
+  background-color: #002b5b;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.main {
+  padding: 40px;
+}
